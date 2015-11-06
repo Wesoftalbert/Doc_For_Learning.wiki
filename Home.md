@@ -1,0 +1,3 @@
+Driver.quit
+Driver.close
+Quit方法将退出整个浏览器，而close只是关掉一个tab。但是如果只有一个tab。默认大部分的浏览器将完全退出。
